@@ -1,15 +1,19 @@
 {
-  "title": "Sample Project 1",
-  "category": "Graphic Design",
-  "description": "Sample content. Replace this project from the Admin dashboard with your real work.",
-  "cover": "/images/sample/p1/cover.svg",
+  "title": "The Bean House",
+  "category": "Social Media Design",
+  "description": "A creative social media design project for The Bean House, featuring visually appealing layouts, a warm coffee-inspired aesthetic, and engaging elements that reflect the brand’s identity and attract customers.",
+  "cover": "/images/uploads/cover01.png",
   "images": [
-    "/images/sample/p1/g1.svg",
-    "/images/sample/p1/g2.svg",
-    "/images/sample/p1/g3.svg",
-    "/images/sample/p1/g4.svg",
-    "/images/sample/p1/g5.svg",
-    "/images/sample/p1/g6.svg"
+    "/images/uploads/bean-house-01-cravings-and-sips.webp",
+    "/images/uploads/bean-house-06-savour.webp",
+    "/images/uploads/bean-house-07-chicken-wings.webp",
+    "/images/uploads/bean-house-03-a-little-bite-of-happiness.webp",
+    "/images/uploads/bean-house-04-grilled-to-perfection.webp",
+    "/images/uploads/bean-house-05-a-taste-of-the-ocean.webp",
+    "/images/uploads/bean-house-02-taste-more.webp",
+    "/images/uploads/bean-house-08-location-map.webp",
+    "/images/uploads/bean-house-09-cup-in-hand.webp",
+    "/images/uploads/bean-house-10-good-beans-better-days.webp"
   ],
   "order": 1
 }
