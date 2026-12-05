@@ -41,11 +41,11 @@ export default function ProjectModal({ project, onClose }) {
       transition={{ duration: 0.25 }} className="fixed inset-0 z-[60] overflow-y-auto bg-bg">
       <button ref={closeRef} onClick={onClose} aria-label="Close project" className={`${btn} fixed right-4 top-4 z-10 border border-line/10`}><X size={20} /></button>
       <div className="mx-auto grid max-w-6xl gap-8 px-5 pb-10 pt-16 lg:grid-cols-[1fr_300px] lg:items-center lg:pt-20">
-        <div ref={viewerRef} className="relative overflow-hidden rounded-3xl border border-line/10 bg-surface">
-          <div className="grid aspect-[3/2] place-items-center overflow-hidden">
+        <div ref={viewerRef} className="relative overflow-hidden rounded-3xl border border-line/10 bg-surface [&:fullscreen]:rounded-none [&:fullscreen]:border-0 [&:fullscreen]:bg-black">
+          <div className="flex h-[min(72vh,820px)] items-center justify-center overflow-hidden lg:h-[min(80vh,860px)] [:fullscreen_&]:h-screen">
             <AnimatePresence initial={false} mode="wait" custom={dir}>
-              <motion.img key={index} src={images[index]} alt={`${project.title}, image ${index + 1} of ${images.length}`} width="1200" height="800"
-                custom={dir} variants={variants} initial="enter" animate="center" exit="exit" transition={{ duration: 0.25 }} className="h-full w-full object-contain" />
+              <motion.img key={index} src={images[index]} alt={`${project.title}, image ${index + 1} of ${images.length}`} decoding="async"
+                custom={dir} variants={variants} initial="enter" animate="center" exit="exit" transition={{ duration: 0.25 }} className="max-h-full max-w-full object-contain" />
             </AnimatePresence>
           </div>
           {images.length > 1 && (<>

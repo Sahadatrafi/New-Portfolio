@@ -41,8 +41,10 @@ export default function DesignPage({ projects, contactHref }) {
         <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
           {slice.map((p) => (
             <button key={p.id} onClick={() => setActive(p)} className="group text-left">
-              <div className="aspect-[4/5] overflow-hidden rounded-3xl border border-line/10 bg-surface">
-                <img src={p.cover} alt={`${p.title} cover`} width="800" height="1000" loading="lazy" draggable={false} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-line/10 bg-surface">
+                {/* A soft blurred copy fills any empty space, so 1:1 and 4:5 designs both show in full without cropping */}
+                <img src={p.cover} alt="" aria-hidden="true" loading="lazy" draggable={false} className="absolute inset-0 h-full w-full scale-125 object-cover opacity-60 blur-2xl" />
+                <img src={p.cover} alt={`${p.title} cover`} loading="lazy" draggable={false} className="relative h-full w-full object-contain transition duration-500 group-hover:scale-105" />
               </div>
               <h3 className="mt-3 font-medium leading-snug">{p.title}</h3>
               <p className="text-sm text-muted">{p.category}</p>
