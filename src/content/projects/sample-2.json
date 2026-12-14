@@ -1,15 +1,16 @@
 {
-  "title": "Sample Project 2",
-  "category": "Branding",
-  "description": "Sample content. Replace this project from the Admin dashboard with your real work.",
-  "cover": "/images/sample/p2/cover.svg",
+  "title": "Barakah Housing LTD | Property Investment",
+  "category": "Real Estate",
+  "description": "Social media designs created for Barakah Housing Ltd., a real estate company, to promote its property investment offers. Each post presents the investment opportunity with a clean, professional layout and a clear message, designed to catch attention in the feed and encourage inquiries. The posts were well received by the audience.",
+  "cover": "/images/uploads/cover.webp",
   "images": [
-    "/images/sample/p2/g1.svg",
-    "/images/sample/p2/g2.svg",
-    "/images/sample/p2/g3.svg",
-    "/images/sample/p2/g4.svg",
-    "/images/sample/p2/g5.svg",
-    "/images/sample/p2/g6.svg"
+    "/images/uploads/post-01.webp",
+    "/images/uploads/post-02.webp",
+    "/images/uploads/post-03.webp",
+    "/images/uploads/post-04.webp",
+    "/images/uploads/post-05.webp",
+    "/images/uploads/post-06.webp",
+    "/images/uploads/post-07.webp"
   ],
   "order": 2
 }
