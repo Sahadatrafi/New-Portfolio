@@ -3,8 +3,14 @@
   "title": "Kind Words",
   "intro": "Words from the people I've worked with.",
   "items": [
-    { "name": "Sample Client One", "role": "Sample role, Sample company", "quote": "Sample review. This is placeholder text so you can see the design. Replace it with a real review from the Admin dashboard.", "avatar": "", "screenshot": "", "rating": 5, "sample": true },
-    { "name": "Sample Client Two", "role": "Sample role, Sample company", "quote": "Sample review. Add a client's real words here, with or without a photo, rating or chat screenshot.", "avatar": "", "screenshot": "", "rating": 5, "sample": true },
-    { "name": "Sample Client Three", "role": "Sample role, Sample company", "quote": "Sample review. You can also upload a screenshot of a message or comment instead of typing the text.", "avatar": "", "screenshot": "", "rating": 0, "sample": true }
+    {
+      "name": "Abu Taleb",
+      "role": "Marketing Executive, Cumilla People's Hospital",
+      "quote": "Rafi is my go-to creative professional. His creativity, attention to detail, and commitment to quality make him someone I can always rely on. Highly recommended!",
+      "avatar": "/images/uploads/abu-taleb.webp",
+      "screenshot": "",
+      "rating": 5,
+      "sample": false
+    }
   ]
 }
